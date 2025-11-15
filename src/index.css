@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+
+:root {
+  --font-sans-primary: "saans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-black: #000;
+  --color-white: #fff;
+
+  --color-grey-50: #f7f7f7;
+  --color-grey-100: #efeeec;
+  --color-grey-300: #6a6a6a;
+  --color-grey-500: #1f1f1f;
+  --color-grey-800: #121212;
+
+  --default-transition-duration: .6s;
+  --default-transition-timing-function: cubic-bezier(.135, .9, .15, 1);
+
+  --radius-xl: .75rem;
+  --radius-2xl: 1rem;
+  --radius-3xl: 1.5rem;
+
+  --text-xl: 1.375rem;
+  --text-4xl: 2.25rem;
+  font: var(--font-sans-primary);
+  color:var(--color-grey-800) ;
+  background:var(--color-grey-100);
+  border-color: var(--color-white);
+  
+}
+@keyframes slideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.7s ease-out;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+  animation: slideUp 0.7s ease-out;
+}
+
